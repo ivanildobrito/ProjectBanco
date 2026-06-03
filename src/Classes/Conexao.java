@@ -17,6 +17,9 @@ import java.sql.SQLException;
  */
 public class Conexao {
     public static void main(String[] args) {
+        
+        
+        System.out.println("Minha conexão");
         //teste conexao
         obterConexao();
         System.out.println("Conectado com sucesso");
